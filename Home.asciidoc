@@ -1,0 +1,7 @@
+
+android多媒体相关学习知识，自己在学习过程中，在网上找的资料，然后学习时做了个小DEMO，后续有时间还会进行完善。目前功能有：
+ 1，MediaPlayer与VideoView基本使用;
+ 2,PCM与WVA，MP3与AAC转化;
+ 3,SurfaceView+Camera使用;
+ 4,H264本地视频解码播放 
+5，OpenGL最基础使用。
